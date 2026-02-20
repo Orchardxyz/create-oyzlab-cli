@@ -1,0 +1,45 @@
+{
+  "name": "@oyzlab/create-cli",
+  "version": "0.1.0",
+  "description": "A personal scaffolding CLI for creating projects from templates",
+  "type": "module",
+  "bin": {
+    "create-oyzlab": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.9.1",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "template",
+    "oyzlab"
+  ],
+  "author": "Orchard",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

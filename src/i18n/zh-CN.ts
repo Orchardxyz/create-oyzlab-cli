@@ -6,6 +6,18 @@ export const zhCN: Messages = {
     placeholder: 'my-project',
     error: '项目名称不能为空',
   },
+  description: {
+    label: '项目描述',
+    placeholder: '简短描述你的项目',
+  },
+  author: {
+    label: '作者',
+    placeholder: '你的名字 <you@example.com>',
+  },
+  githubRepoUrl: {
+    label: 'GitHub 仓库地址',
+    placeholder: 'https://github.com/username/repo',
+  },
   template: {
     label: '选择模板',
     error: '请选择一个模板',

@@ -4,6 +4,18 @@ export const en = {
     placeholder: 'my-project',
     error: 'Project name cannot be empty',
   },
+  description: {
+    label: 'Project description',
+    placeholder: 'A brief description of your project',
+  },
+  author: {
+    label: 'Author',
+    placeholder: 'Your Name <you@example.com>',
+  },
+  githubRepoUrl: {
+    label: 'GitHub repository URL',
+    placeholder: 'https://github.com/username/repo',
+  },
   template: {
     label: 'Select a template',
     error: 'Please select a template',

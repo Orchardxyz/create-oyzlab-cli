@@ -15,7 +15,8 @@ async function main() {
   }
 
   const argName = process.argv[2]
-  const { projectName, template } = await runPrompts(templates, argName)
+  const { projectName, description, author, githubRepoUrl, template } =
+    await runPrompts(templates, argName)
 
   const targetDir = path.resolve(process.cwd(), projectName)
 
@@ -34,7 +35,12 @@ async function main() {
   spinner.start(t.creating(projectName))
 
   try {
-    await createProject(projectName, template, targetDir)
+    await createProject(template, targetDir, {
+      PACKAGE_NAME: projectName,
+      PACKAGE_DESCRIPTION: description,
+      AUTHOR: author,
+      GITHUB_REPO_URL: githubRepoUrl,
+    })
     spinner.stop(t.creating(projectName))
   } catch (err) {
     spinner.stop()
